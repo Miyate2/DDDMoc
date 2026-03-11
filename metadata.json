@@ -1,0 +1,5 @@
+{
+  "name": "IFC Check Tool",
+  "description": "IFCモデルに対して、専門知識がなくても直感的にチェック条件を定義・実行できるWebアプリケーションのモックアップ。",
+  "requestFramePermissions": []
+}
